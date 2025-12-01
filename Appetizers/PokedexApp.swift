@@ -8,10 +8,13 @@
 import SwiftUI
 
 @main
-struct AppetizersApp: App {
+struct PokedexApp: App {
+    
+    var myPokemon = MyPokemon()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            PokemonTabView().environmentObject(myPokemon)
         }
     }
 }
